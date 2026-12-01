@@ -19,8 +19,8 @@
                     "id": 817354652,
                     "language": "Python",
                     "license": "NOASSERTION",
-                    "last_commit": "2026-11-29T06:05:26Z",
-                    "open_issues": 274,
+                    "last_commit": "2026-11-30T22:50:06Z",
+                    "open_issues": 276,
                     "owner": "TEN-framework",
                     "repo": "ten-framework",
                     "stars": 11250,
@@ -76,7 +76,7 @@
                     "open_issues": 13,
                     "owner": "QwenAudio",
                     "repo": "qwen-audio-agent",
-                    "stars": 3298,
+                    "stars": 3312,
                     "topics": [
                       "acp",
                       "agent",
@@ -128,10 +128,10 @@
                     "language": "Python",
                     "license": "MIT",
                     "last_commit": "2026-08-31T17:19:19Z",
-                    "open_issues": 190,
+                    "open_issues": 194,
                     "owner": "openai",
                     "repo": "whisper",
-                    "stars": 113748,
+                    "stars": 113868,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T23:09:59.637Z"
@@ -149,10 +149,10 @@
                     "language": "Python",
                     "license": "MIT",
                     "last_commit": "2026-11-25T18:03:50Z",
-                    "open_issues": 32,
+                    "open_issues": 33,
                     "owner": "SYSTRAN",
                     "repo": "faster-whisper",
-                    "stars": 27116,
+                    "stars": 27137,
                     "topics": [
                       "deep-learning",
                       "inference",
@@ -178,11 +178,11 @@
                     "id": 569959091,
                     "language": "Python",
                     "license": "MIT",
-                    "last_commit": "2026-11-28T23:08:28Z",
-                    "open_issues": 72,
+                    "last_commit": "2026-11-30T17:12:37Z",
+                    "open_issues": 75,
                     "owner": "modelscope",
                     "repo": "FunASR",
-                    "stars": 21165,
+                    "stars": 21181,
                     "topics": [
                       "asr",
                       "audio",
@@ -220,11 +220,11 @@
                     "id": 200722670,
                     "language": "Python",
                     "license": "Apache-2.0",
-                    "last_commit": "2026-11-29T19:34:11Z",
-                    "open_issues": 459,
+                    "last_commit": "2026-12-01T01:12:05Z",
+                    "open_issues": 445,
                     "owner": "NVIDIA-NeMo",
                     "repo": "Speech",
-                    "stars": 18798,
+                    "stars": 18800,
                     "topics": [
                       "asr",
                       "deeplearning",
@@ -256,7 +256,7 @@
                     "open_issues": 36,
                     "owner": "moonshine-ai",
                     "repo": "moonshine",
-                    "stars": 11630,
+                    "stars": 11639,
                     "topics": [
                       "intent-recognition",
                       "stt",
@@ -283,7 +283,7 @@
                     "open_issues": 15,
                     "owner": "QwenAudio",
                     "repo": "SenseVoice",
-                    "stars": 9839,
+                    "stars": 9844,
                     "topics": [
                       "asr",
                       "audio-analysis",
@@ -325,7 +325,7 @@
                     "open_issues": 27,
                     "owner": "QwenLM",
                     "repo": "Qwen3-ASR",
-                    "stars": 3956,
+                    "stars": 3958,
                     "topics": []
                   },
                   "first_seen": "2026-09-27T17:54:27.606Z"
@@ -394,7 +394,7 @@
                     "open_issues": 389,
                     "owner": "resemble-ai",
                     "repo": "chatterbox",
-                    "stars": 28207,
+                    "stars": 28290,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T23:09:59.637Z"
@@ -415,7 +415,7 @@
                     "open_issues": 60,
                     "owner": "QwenLM",
                     "repo": "Qwen3-TTS",
-                    "stars": 14768,
+                    "stars": 14792,
                     "topics": []
                   },
                   "first_seen": "2026-09-27T17:54:27.606Z"
@@ -432,11 +432,11 @@
                     "id": 956792596,
                     "language": "C++",
                     "license": "GPL-3.0",
-                    "last_commit": "2026-11-28T18:56:56Z",
+                    "last_commit": "2026-11-30T20:36:16Z",
                     "open_issues": 74,
                     "owner": "OHF-Voice",
                     "repo": "piper1-gpl",
-                    "stars": 6458,
+                    "stars": 6485,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T23:09:59.637Z"
@@ -457,7 +457,7 @@
                     "open_issues": 126,
                     "owner": "canopyai",
                     "repo": "Orpheus-TTS",
-                    "stars": 6416,
+                    "stars": 6418,
                     "topics": [
                       "llm",
                       "realtime",
@@ -482,7 +482,7 @@
                     "open_issues": 90,
                     "owner": "thewh1teagle",
                     "repo": "kokoro-onnx",
-                    "stars": 2936,
+                    "stars": 2937,
                     "topics": [
                       "kokoro",
                       "onnxruntime",
@@ -504,8 +504,8 @@
                     "id": 712370652,
                     "language": "Python",
                     "license": "MPL-2.0",
-                    "last_commit": "2026-11-28T09:01:21Z",
-                    "open_issues": 25,
+                    "last_commit": "2026-11-30T20:46:27Z",
+                    "open_issues": 22,
                     "owner": "idiap",
                     "repo": "coqui-ai-TTS",
                     "stars": 2356,
@@ -547,7 +547,7 @@
                 "open_issues": 12,
                 "owner": "snakers4",
                 "repo": "silero-vad",
-                "stars": 10795,
+                "stars": 10804,
                 "topics": [
                   "onnx",
                   "onnx-runtime",
@@ -581,7 +581,7 @@
                 "open_issues": 23,
                 "owner": "pipecat-ai",
                 "repo": "smart-turn",
-                "stars": 1691,
+                "stars": 1692,
                 "topics": []
               },
               "first_seen": "2026-08-28T23:09:59.637Z"
@@ -602,7 +602,7 @@
                 "open_issues": 10,
                 "owner": "livekit",
                 "repo": "eot-bench",
-                "stars": 78,
+                "stars": 79,
                 "topics": []
               },
               "first_seen": "2026-09-27T17:54:27.606Z"
@@ -636,7 +636,7 @@
                 "open_issues": 9,
                 "owner": "Xiaobin-Rong",
                 "repo": "gtcrn",
-                "stars": 783,
+                "stars": 785,
                 "topics": [
                   "lightweight",
                   "speech-enhancement"
@@ -660,7 +660,7 @@
                 "open_issues": 5,
                 "owner": "ceva-ip",
                 "repo": "DPDFNet",
-                "stars": 198,
+                "stars": 199,
                 "topics": [
                   "audio",
                   "audio-denoising",
@@ -711,11 +711,11 @@
                 "id": 736272311,
                 "language": "Python",
                 "license": "BSD-2-Clause",
-                "last_commit": "2026-11-29T11:36:47Z",
-                "open_issues": 591,
+                "last_commit": "2026-12-01T02:57:19Z",
+                "open_issues": 599,
                 "owner": "pipecat-ai",
                 "repo": "pipecat",
-                "stars": 17515,
+                "stars": 17543,
                 "topics": [
                   "ai",
                   "chatbot-framework",
@@ -739,11 +739,11 @@
                 "id": 707441527,
                 "language": "Python",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-29T07:32:51Z",
-                "open_issues": 1045,
+                "last_commit": "2026-12-01T04:02:30Z",
+                "open_issues": 1048,
                 "owner": "livekit",
                 "repo": "agents",
-                "stars": 15407,
+                "stars": 15416,
                 "topics": [
                   "agents",
                   "ai",
@@ -875,11 +875,11 @@
                 "id": 1219087723,
                 "language": "Python",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-29T21:14:10Z",
-                "open_issues": 1142,
+                "last_commit": "2026-12-01T04:03:12Z",
+                "open_issues": 1124,
                 "owner": "future-agi",
                 "repo": "future-agi",
-                "stars": 2306,
+                "stars": 2308,
                 "topics": [
                   "agent-evaluation",
                   "ai-agents",
@@ -917,11 +917,11 @@
                 "id": 1190112610,
                 "language": "Python",
                 "license": "MIT",
-                "last_commit": "2026-11-29T00:03:02Z",
-                "open_issues": 28,
+                "last_commit": "2026-11-30T17:20:33Z",
+                "open_issues": 29,
                 "owner": "ServiceNow",
                 "repo": "eva",
-                "stars": 243,
+                "stars": 242,
                 "topics": [
                   "agentic-ai",
                   "asr",
@@ -946,7 +946,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T21:25:51.055Z",
+    "last_updated": "2026-12-01T04:05:12.995Z",
     "original_repository_info": {
       "archived": false,
       "description": "Set of 📝 with 🔗 to help those building Voice AI agents 🎙️🤖",
